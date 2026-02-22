@@ -1,2 +1,2 @@
-"first commit made by john2"
+"first commit made by john"
 "lol"
